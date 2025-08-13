@@ -1,0 +1,181 @@
+item-on-join:
+  enabled: true
+  material: 'CHEST'
+  amount: 1
+  enchanted: false
+  data: 0
+  display-name: '&e&lCollectibles &7(Right Click)'
+  lore:
+    - '&7Right Click to open the cosmetics GUI!'
+
+ticks: 1
+
+inventory-settings:
+  title: '&8Available Cosmetics'
+  size: 45
+
+main:
+  cloaks:
+    material: 'ENCHANTMENT_TABLE'
+    slot: 19
+    amount: 1
+    data: 0
+    display-name: '&eCloaks'
+    lore:
+      - '&7Click to browse the available cloaks!'
+  projectile-trails:
+    material: 'ARROW'
+    slot: 22
+    amount: 1
+    data: 0
+    display-name: '&eProjectile Trails'
+    lore:
+      - '&7Click to browse the available trails!'
+  particle-auras:
+    material: 'ENDER_PORTAL'
+    slot: 25
+    amount: 1
+    data: 0
+    display-name: '&eParticle Auras'
+    lore:
+      - '&7Click to browse the available particle auras!'
+
+cosmetics:
+  cloaks:
+    golden-cloak:
+      effect: 'FLAME'
+      slot: 0
+      material: 'BLAZE_POWDER'
+      amount: 1
+      data: 0
+      display-name: '&6Fire Wings'
+      lore:
+        - '&7Click to equip!'
+    ice-cloak:
+      effect: 'SNOW_SHOVEL'
+      slot: 1
+      material: 'SNOW_BALL'
+      amount: 1
+      data: 0
+      display-name: '&fIce Wings'
+      lore:
+        - '&7Click to equip!'
+    diamond-cloak:
+      effect: 'PORTAL'
+      slot: 2
+      material: 'DIAMOND'
+      amount: 1
+      data: 0
+      display-name: '&aEmerald Cloak'
+      lore:
+        - '&7Click to equip!'
+    emerald-cloak:
+      effect: 'HAPPY_VILLAGER'
+      slot: 3
+      material: 'EMERALD'
+      amount: 1
+      data: 0
+      display-name: '&bDiamond Cloak'
+      lore:
+        - '&7Click to equip!'
+  particle-auras:
+    lava:
+      effect: 'LAVA'
+      slot: 0
+      material: 'LAVA_BUCKET'
+      amount: 1
+      data: 0
+      display-name: '&eLava Particles'
+      lore:
+        - '&7Click to equip!'
+    redstone:
+      effect: 'REDSTONE'
+      slot: 1
+      material: 'REDSTONE'
+      amount: 1
+      data: 0
+      display-name: '&4RedStone Particles'
+      lore:
+        - '&7Click to equip!'
+    coal:
+      effect: 'SMOKE'
+      slot: 2
+      material: 'COAL'
+      amount: 1
+      data: 0
+      display-name: '&7Coal Particles'
+      lore:
+        - '&7Click to equip!'
+    water:
+      effect: 'SPLASH'
+      slot: 3
+      material: 'WATER_BUCKET'
+      amount: 1
+      data: 0
+      display-name: '&9Water Particles'
+      lore:
+        - '&7Click to equip!'
+  projectile-trails:
+    flame:
+      effect: 'FLAME'
+      slot: 0
+      material: 'BLAZE_POWDER'
+      amount: 1
+      data: 0
+      display-name: '&6Flame Trail'
+      lore:
+        - '&7Leave a fiery trail behind your arrows!'
+    smoke:
+      effect: 'SMOKE'
+      slot: 1
+      material: 'COAL'
+      amount: 1
+      data: 0
+      display-name: '&8Smoke Trail'
+      lore:
+        - '&7Dark smoke follows your projectiles.'
+    crit:
+      effect: 'CRIT'
+      slot: 2
+      material: 'IRON_SWORD'
+      amount: 1
+      data: 0
+      display-name: '&bCritical Trail'
+      lore:
+        - '&7Sparkling crit particles follow your arrows.'
+    happy-villager:
+      effect: 'HAPPY_VILLAGER'
+      slot: 3
+      material: 'EMERALD'
+      amount: 1
+      data: 0
+      display-name: '&aEmerald Sparkle Trail'
+      lore:
+        - '&7Green sparkles follow your projectiles.'
+    portal:
+      effect: 'PORTAL'
+      slot: 4
+      material: 'ENDER_PEARL'
+      amount: 1
+      data: 0
+      display-name: '&5Ender Trail'
+      lore:
+        - '&7Purple portal particles follow your arrows.'
+    lava-drip:
+      effect: 'LAVADRIP'
+      slot: 5
+      material: 'LAVA_BUCKET'
+      amount: 1
+      data: 0
+      display-name: '&eMolten Trail'
+      lore:
+        - '&7Dripping lava particles behind your shots.'
+    water-drip:
+      effect: 'WATERDRIP'
+      slot: 6
+      material: 'WATER_BUCKET'
+      amount: 1
+      data: 0
+      display-name: '&9Aqua Trail'
+      lore:
+        - '&7Dripping water particles follow your projectiles.'
